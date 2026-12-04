@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Backup files
+*_backup.py
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+Security_Assessment_Report.txt
+
+# Environment and secrets
+.env
+.env.*
